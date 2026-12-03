@@ -1,0 +1,9 @@
+HOMME A LA MER - Azzura (PWA iPhone)
+
+Mettre sur GitHub Pages :
+1. Creer un depot PUBLIC (ex. mob-azzura).
+2. Add file > Upload files : envoyer les 6 fichiers A LA RACINE (pas le zip). Pour une mise a jour, renvoyer seulement index.html et sw.js (memes noms : ils remplacent les anciens).
+   index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png, apple-touch-icon.png
+3. Settings > Pages > Source : Deploy from a branch > main / (root) > Save.
+4. Ouvrir https://TON-PSEUDO.github.io/mob-azzura/ dans SAFARI (pas Chrome) sur l'iPhone.
+5. Partager > Sur l'ecran d'accueil. Lancer ensuite depuis l'icone.
